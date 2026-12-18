@@ -1,12 +1,10 @@
 class Solution:
     def fullJustify(self, words: List[str], maxWidth: int) -> List[str]:
-        result = []  # To store the final justified lines
-        line = []    # To temporarily store words for current line
-        line_length = 0  # To track the length of the words in the current line
+        result = []  
+        line = []   
+        line_length = 0  
         
-        # Loop through each word in the input words list
         for word in words:
-            # Check if adding the current word exceeds the maxWidth for the line
             if line_length + len(line) + len(word) <= maxWidth:
                 line.append(word)  # Add the word to the line
                 line_length += len(word)  # Update the line length
